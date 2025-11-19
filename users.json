@@ -1,0 +1,14 @@
+{
+  "test": {
+    "username": "test",
+    "fname": "somename",
+    "lname": "somename",
+    "password": "a993cef0e2a8600d8a7b320404fdc4f19aebe7f7fa4a887925ef001dc5f75c3d"
+  },
+  "rupesh": {
+    "username": "rupesh",
+    "fname": "Foo",
+    "lname": "Bar",
+    "password": "7b77e9990eb94e3d34d18606737d9036b25269aa9c40de71c2478306036dce16"
+  }
+}
